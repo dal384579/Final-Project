@@ -44,6 +44,7 @@ def draw_board(screen, board):
     for row in range(Size):
         for col in range(Size):
             value = board[row][col]
+            x = Margin + Gap_Size + col * (Tile_Size + Gap_Size)
 
     #make grid
     #for statement to define row
