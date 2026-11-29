@@ -50,10 +50,10 @@ def draw_board(screen, board):
     
 
 
-#def main:
+def main:
 
 
 
 
-#if __name__ == "__main__":
-    #main()
+if __name__ == "__main__":
+    main()
