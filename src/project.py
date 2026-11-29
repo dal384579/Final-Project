@@ -35,8 +35,8 @@ class Board:
     Font = (255, 253, 208) #cream
     Font_Color = pygame.font.SysFont('Cooper Black', 40)
 
-    def draw_tile(screen):
-        #set color to equal Tile_Colors
+    def draw_tile(screen, value):
+        color = Tile_Colors.get(value, (60, 58, 50))
         #set tile shape to be a square using deminsions
         #draw tile specific to its number!!
     def draw_board(screen):
