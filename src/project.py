@@ -90,8 +90,9 @@ def row_left(row):
                for i in new_row
                if i != 0]
     new_row += [0] * (Size - len(new_row))
+    return new_row
 def move_left(board):
-
+    
 
 def move_right(board):
 
