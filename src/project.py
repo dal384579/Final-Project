@@ -102,6 +102,10 @@ def move_left(board):
 
 def move_right(board):
     new_board = []
+    for row in board:
+        new_board.append(row_left(row[::-1])[::-1])
+    return new_board
+
 
 def move_down(board):
 
