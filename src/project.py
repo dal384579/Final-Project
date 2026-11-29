@@ -33,10 +33,11 @@ Tile_Colors = {
 Font = (255, 253, 208) #cream
 Font_Color = pygame.font.SysFont('Cooper Black', 40)
     
-def draw_tile(screen, value):
+def draw_tile(screen, value, x, y):
     color = Tile_Colors.get(value, (60, 58, 50))
-    #set tile shape to be a square using deminsions
-    #draw tile specific to its number!!
+    Tile_Shape = pygame.Rect(x, y, Tile_Size, Tile_Size)
+    pygame.draw.rect(screen, color, Tile_Shape)
+    
 def draw_board(screen):
     #screen.fill(Bg_color)
     #make grid
