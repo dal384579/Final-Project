@@ -55,5 +55,5 @@ def draw_board(screen, board):
 
 
 
-if __name__ == "__main__":
-    main()
+#if __name__ == "__main__":
+    #main()
