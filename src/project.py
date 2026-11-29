@@ -38,6 +38,7 @@ def draw_tile(screen, value, x, y):
     color = Tile_Colors.get(value, (60, 58, 50))
     Tile_Shape = pygame.Rect(x, y, Tile_Size, Tile_Size)
     pygame.draw.rect(screen, color, Tile_Shape)
+    if value != 0:
 
 def draw_board(screen, board):
     screen.fill(Bg_Color)
