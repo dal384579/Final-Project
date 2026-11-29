@@ -82,7 +82,14 @@ def row_left(row):
                for i in row 
                if i != 0]
     new_row += [0] * (Size - len(new_row))
-
+    for i in range(Size - 1):
+        if new_row[i] == new_row[i + 1] and new_row[i] != 0:
+            new_row[i] *= 2
+            new_row[i +1] = 0
+    new_row = [i
+               for i in new_row
+               if i != 0]
+    new_row += [0] * (Size - len(new_row))
 def move_left(board):
 
 
