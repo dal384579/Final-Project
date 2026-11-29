@@ -108,6 +108,10 @@ def move_right(board):
 
 
 def move_down(board):
+    new_board = list(zip(*board))
+    new_board = move_right(new_board)
+    return [list(row)
+            for row in zip(*new_board)]
 
 
 def move_up(board):
