@@ -122,6 +122,13 @@ def move_up(board):
 
 
 
+def player_win(board):
+
+
+def avaliable_moves(board):
+
+
+
 def main:
 
 
