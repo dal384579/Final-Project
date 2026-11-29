@@ -50,7 +50,7 @@ def draw_board(screen, board):
     
 
 
-def main:
+#def main:
 
 
 
