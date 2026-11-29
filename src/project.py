@@ -62,9 +62,7 @@ def new_tile(board):
     if Blank_Space:
         row, col = random.choice(Blank_Space)
         board[row][col] = 2 if random.random() < 0.9 else 4
-    # define demensions of an empty tile
-    #write an if statement on what to do with empty spaces
-        #use random to generste a new tile
+    
     
 
 
