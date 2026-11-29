@@ -52,6 +52,10 @@ def draw_board(screen, board):
             x = Margin + Gap_Size + col * (Tile_Size + Gap_Size)
             y = Margin + Gap_Size + row * (Tile_Size + Gap_Size)
             draw_tile(screen, value, x, y)
+
+
+def new_tile(board):
+    
     
 
 
