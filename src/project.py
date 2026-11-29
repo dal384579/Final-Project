@@ -57,7 +57,7 @@ def draw_board(screen, board):
 
 
 def new_tile(board):
-    Blank_Space = 
+    Blank_Space = [(row, col) for row in range(Size) for col in range(Size) in board[row][col] == 0]
     # define demensions of an empty tile
     #write an if statement on what to do with empty spaces
         #use random to generste a new tile
