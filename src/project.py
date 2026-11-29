@@ -40,7 +40,8 @@ def draw_tile(screen, value, x, y):
     pygame.draw.rect(screen, color, Tile_Shape)
     if value != 0:
         text = FONT.render(str(value), True, Font_Color)
-        text_shape = text.get_rect(center = (x + Tile_Size / 2, y + Tile_Size /2))
+        text_shape = text.get_rect(center = (x + Tile_Size / 2, 
+                                             y + Tile_Size /2))
 
 def draw_board(screen, board):
     screen.fill(Bg_Color)
