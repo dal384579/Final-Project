@@ -3,7 +3,9 @@ import pygame
 import random
 
 
+
 pygame.init()
+
 
 
 #dimensions
@@ -14,6 +16,8 @@ Margin = 20
 Screen = Size * Tile_Size + (Size +1) * Gap_Size + 2 * Margin
 Screen_Height = Screen
 Screen_Width = Screen
+
+
 
 #color for tiles and bg
 Bg_Color = (255, 253, 208) #cream
@@ -32,10 +36,15 @@ Tile_Colors = {
     2048:(31, 0, 255)
     }
 
+
+
 #font of game
 Font = (255, 253, 208) #cream
 Font_Color = pygame.font.SysFont('Cooper Black', 40)
+
+
     
+#drawing tiles and board
 def draw_tile(screen, value, x, y):
     color = Tile_Colors.get(value, (60, 58, 50))
     Tile_Shape = pygame.Rect(x, y, Tile_Size, Tile_Size)
@@ -56,6 +65,8 @@ def draw_board(screen, board):
             draw_tile(screen, value, x, y)
 
 
+
+#generating new tiles
 def new_tile(board):
     Blank_Space = [(row, col) for row in range(Size) 
                    for col in range(Size) in board[row][col] == 0]
@@ -63,8 +74,27 @@ def new_tile(board):
         row, col = random.choice(Blank_Space)
         board[row][col] = 2 if random.random() < 0.9 else 4
     
-    
+
+
 #tile movements!
+def row_left(row):
+    new_row = [i
+               for i in row 
+               if i != 0]
+    new_row += [0] * (Size - len(new_row))
+
+def move_left(board):
+
+
+def move_right(board):
+
+
+def move_down(board):
+
+
+def move_up(board):
+
+
 
 
 def main:
