@@ -91,8 +91,13 @@ def row_left(row):
                if i != 0]
     new_row += [0] * (Size - len(new_row))
     return new_row
+
+
 def move_left(board):
     new_board = []
+    for row in board:
+        new_board.append(row_left(row))
+    return new_board
 
 
 def move_right(board):
