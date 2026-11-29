@@ -64,6 +64,7 @@ def new_tile(board):
         board[row][col] = 2 if random.random() < 0.9 else 4
     
     
+#tile movements!
 
 
 def main:
