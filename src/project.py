@@ -41,7 +41,7 @@ Tile_Colors = {
 
 #font of game
 Font_Color = (255, 253, 208) #cream
-Font = pygame.font.SysFont((None), 40)
+Font = pygame.font.SysFont('Menlo', 40)
 
 
     
