@@ -178,6 +178,9 @@ def main():
 
         if won:
             text = Font.render("Congrats! You Win!", True, (255,0,0))
+            text_rect = text.get_rect(center=
+                                      (Screen_Width // 2, 
+                                       Screen_Height // 2))
 
 
 
