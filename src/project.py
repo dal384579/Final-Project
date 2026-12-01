@@ -129,7 +129,9 @@ def player_win(board):
     return False
 
 def avaliable_moves(board):
-    
+    for row in range(Size):
+        if 0 in board[row]:
+            return True
 
 
 
