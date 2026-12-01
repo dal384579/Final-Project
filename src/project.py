@@ -164,7 +164,13 @@ def main():
                 if not won and not lose:
                     if event.key == pygame.K_LEFT:
                         board = move_left(board)
-                    elif 
+                    elif event.key == pygame.K_RIGHT:
+                        board = move_right(board)
+                    elif event.key == pygame.K_UP:
+                        board = move_up(board)
+                    elif event.key == pygame.K_DOWN:
+                        board = move_down(board)
+
 
 
 
