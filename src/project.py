@@ -69,7 +69,7 @@ def draw_board(screen, board):
 #generating new tiles
 def new_tile(board):
     Blank_Space = [(row, col) for row in range(Size) 
-        for col in range(Size) in board[row][col] == 0]
+        for col in range(Size) if board[row][col] == 0]
     if Blank_Space:
         row, col = random.choice(Blank_Space)
         board[row][col] = 2 if random.random() < 0.9 else 4
