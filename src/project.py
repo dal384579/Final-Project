@@ -181,6 +181,14 @@ def main():
             text_rect = text.get_rect(center=
                                       (Screen_Width // 2, 
                                        Screen_Height // 2))
+            game_screen.blit(text, text_rect)
+        elif lose:
+            text = Font.render("Congrats! You Win!", True, (255,0,0))
+            text_rect = text.get_rect(center=
+                                      (Screen_Width // 2, 
+                                       Screen_Height // 2))
+            game_screen.blit(text, text_rect)
+
 
 
 
