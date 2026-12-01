@@ -123,9 +123,13 @@ def move_up(board):
 
 
 def player_win(board):
-
+    for row in board:
+        if 2048 in row:
+            return True
+    return False
 
 def avaliable_moves(board):
+    
 
 
 
