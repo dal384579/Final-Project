@@ -152,7 +152,14 @@ def main():
     new_tile(board)
     new_tile(board)
 
-    
+    running = True
+    won = False
+    lose = False
+
+    while running:
+        for event in pygame.event.get():
+            if event.type == pygame.QUIT:
+                running = False
 
 
 
