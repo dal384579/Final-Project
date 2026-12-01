@@ -159,7 +159,7 @@ def main():
 
     while running:
         for event in pygame.event.get():
-            old_board = [row[:] for row in board]
+            #old_board = [row[:] for row in board]
             if event.type == pygame.QUIT:
                 running = False
             elif event.type == pygame.KEYDOWN:
@@ -173,8 +173,8 @@ def main():
                     elif event.key == pygame.K_DOWN:
                         board = move_down(board)
                     
-                        if board != old_board:
-                            new_tile(board)
+                        #if board != old_board:
+                        new_tile(board)
                         won = player_win(board)
                         lose = not avaliable_moves(board)
 
