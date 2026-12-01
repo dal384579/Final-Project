@@ -160,6 +160,11 @@ def main():
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
                 running = False
+            elif event.type == pygame.KEYDOWN:
+                if not won and not lose:
+                    if event.key == pygame.K_LEFT:
+                        board = move_left(board)
+                    elif 
 
 
 
