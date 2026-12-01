@@ -10,8 +10,8 @@ pygame.init()
 
 #dimensions
 Size = 4
-Gap_Size = 100
-Tile_Size = 10
+Gap_Size = 10
+Tile_Size = 100
 Margin = 20
 Screen = Size * Tile_Size + (Size +1) * Gap_Size + 2 * Margin
 Screen_Height = Screen
