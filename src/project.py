@@ -8,6 +8,12 @@ pygame.init()
 
 
 
+#font of game
+Font_Color = (255, 253, 208) #cream
+Font = None
+
+
+
 #dimensions
 Size = 4
 Gap_Size = 10
@@ -36,12 +42,6 @@ Tile_Colors = {
     1024:(29, 0, 255),
     2048:(31, 0, 255)
     }
-
-
-
-#font of game
-Font_Color = (255, 253, 208) #cream
-Font = pygame.font.SysFont('Menlo', 40)
 
 
     
@@ -145,6 +145,7 @@ def avaliable_moves(board):
 
 
 def main():
+    Font = pygame.font.SysFont('Menlo', 40)
     game_screen = pygame.display.set_mode((Screen_Width, Screen_Height))
     pygame.display.set_caption("2048")
     clock = pygame.time.Clock()
