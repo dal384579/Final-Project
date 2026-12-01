@@ -148,6 +148,10 @@ def main():
     pygame.display.set_caption("2048")
     clock = pygame.time.Clock()
 
+    board = [[0] * Size for _ in range(Size)]
+    new_tile(board)
+    new_tile(board)
+
     
 
 
