@@ -174,6 +174,10 @@ def main():
                     won = player_win(board)
                     lose = not avaliable_moves(board)
 
+        draw_board(game_screen, board)
+
+        
+
 
 
 
