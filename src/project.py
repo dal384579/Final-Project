@@ -10,7 +10,7 @@ pygame.init()
 
 #font of game
 Font_Color = (255, 253, 208) #cream
-Font = None
+Font = pygame.font.Font(None, 50)
 
 
 
@@ -145,7 +145,6 @@ def avaliable_moves(board):
 
 
 def main():
-    Font = pygame.font.SysFont('Menlo', 40)
     game_screen = pygame.display.set_mode((Screen_Width, Screen_Height))
     pygame.display.set_caption("2048")
     clock = pygame.time.Clock()
