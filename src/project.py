@@ -132,6 +132,14 @@ def avaliable_moves(board):
     for row in range(Size):
         if 0 in board[row]:
             return True
+        for col in range(Size - 1):
+            if board[row][col] == board[row][col + 1]:
+                return True
+    for col in range(Size):
+        for row in range(Size - 1):
+            if board[row][col] == board[row + 1][col]:
+                return True
+    return False
 
 
 
