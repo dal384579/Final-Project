@@ -176,6 +176,9 @@ def main():
 
         draw_board(game_screen, board)
 
+        if won:
+            text = Font.render("Congrats! You Win!", True, (255,0,0))
+
 
 
 
