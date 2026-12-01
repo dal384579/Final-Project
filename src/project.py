@@ -189,6 +189,9 @@ def main():
                                        Screen_Height // 2))
             game_screen.blit(text, text_rect)
 
+        pygame.display.flip()
+        clock.tick(30)
+
 
 
 
