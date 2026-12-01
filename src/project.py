@@ -39,8 +39,8 @@ Tile_Colors = {
 
 
 #font of game
-Font = (255, 253, 208) #cream
-Font_Color = pygame.font.SysFont('Cooper Black', 40)
+Font_Color = (255, 253, 208) #cream
+Font = pygame.font.SysFont('Cooper Black', 40)
 
 
     
