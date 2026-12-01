@@ -172,9 +172,9 @@ def main():
                         board = move_up(board)
                     elif event.key == pygame.K_DOWN:
                         board = move_down(board)
-                    new_tile(board)
-                elif board != old_board:
-                    new_tile(board)
+                    
+                    if board != old_board:
+                        new_tile(board)
                     won = player_win(board)
                     lose = not avaliable_moves(board)
 
