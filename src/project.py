@@ -23,6 +23,7 @@ Screen_Width = Screen
 Bg_Color = (255, 253, 208) #cream
 Blank_Space_Tile = (255, 255, 255) #white
 Tile_Colors = {
+    0:(Blank_Space_Tile),
     2:(0, 166, 255),
     4:(0, 111, 255),
     8:(0, 67, 255),
