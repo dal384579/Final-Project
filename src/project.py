@@ -10,7 +10,7 @@ pygame.init()
 
 #font of game
 Font_Color = (255, 253, 208) #cream
-Font = None
+Font = pygame.font.Font(None, 50)
 
 
 
@@ -146,7 +146,6 @@ def avaliable_moves(board):
 
 def main():
     game_screen = pygame.display.set_mode((Screen_Width, Screen_Height))
-    Font = pygame.font.SysFont('Menlo', 40)
     pygame.display.set_caption("2048")
     clock = pygame.time.Clock()
 
@@ -174,10 +173,10 @@ def main():
                     elif event.key == pygame.K_DOWN:
                         board = move_down(board)
                     
-                    if board != old_board:
-                        new_tile(board)
-                    won = player_win(board)
-                    lose = not avaliable_moves(board)
+                        if board != old_board:
+                            new_tile(board)
+                        won = player_win(board)
+                        lose = not avaliable_moves(board)
 
         draw_board(game_screen, board)
 
