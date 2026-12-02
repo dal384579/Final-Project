@@ -172,7 +172,7 @@ def main():
             elif event.type == pygame.KEYDOWN:
                 if event.key == pygame.K_ESCAPE:
                     running = False
-                    
+
                 if not won and not lose:
                     if event.key == pygame.K_LEFT:
                         board = move_left(board)
@@ -188,20 +188,24 @@ def main():
                         won = player_win(board)
                         lose = not avaliable_moves(board)
 
-        draw_board(game_screen, board)
+        full_screen.fill(Fullscreen_bg)
+        
+        draw_board(board_surface, board)
 
         if won:
             text = Font.render("Congrats! You Win!", False, (255,0,0))
             text_rect = text.get_rect(center=
                                       (Screen_Width // 2, 
                                        Screen_Height // 2))
-            game_screen.blit(text, text_rect)
+            board_surface.blit(text, text_rect)
         elif lose:
             text = Font.render("Try Again!", False, (255,0,0))
             text_rect = text.get_rect(center=
                                       (Screen_Width // 2, 
                                        Screen_Height // 2))
-            game_screen.blit(text, text_rect)
+            board_surface.blit(text, text_rect)
+
+            full_screen.blit(board_surface, (board_hori, board_vert))
 
         pygame.display.flip()
         clock.tick(30)
