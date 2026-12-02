@@ -1,6 +1,6 @@
-import random
-
 import pygame
+
+import random
 
 
 
@@ -183,7 +183,7 @@ def main():
                     elif event.key == pygame.K_DOWN:
                         board = move_down(board)
                     
-                        #if board != old_board:
+                    if board != old_board:
                         new_tile(board)
                         won = player_win(board)
                         lose = not avaliable_moves(board)
@@ -205,7 +205,7 @@ def main():
                                        Screen_Height // 2))
             board_surface.blit(text, text_rect)
 
-            full_screen.blit(board_surface, (board_hori, board_vert))
+        full_screen.blit(board_surface, (board_hori, board_vert))
 
         pygame.display.flip()
         clock.tick(30)
