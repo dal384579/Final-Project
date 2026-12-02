@@ -148,6 +148,8 @@ def avaliable_moves(board):
 def main():
     #game_screen = pygame.display.set_mode((Screen_Width, Screen_Height))
     #pygame.display.set_caption("2048")
+    full_screen = pygame.display.set_mode((0, 0), pygame.FULLSCREEN)
+    full_width, full_height = full_screen.get_size()
     clock = pygame.time.Clock()
 
     board = [[0] * Size for _ in range(Size)]
