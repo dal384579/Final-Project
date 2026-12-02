@@ -166,7 +166,7 @@ def main():
 
     while running:
         for event in pygame.event.get():
-            #old_board = [row[:] for row in board]
+            old_board = [row[:] for row in board]
             if event.type == pygame.QUIT:
                 running = False
             elif event.type == pygame.KEYDOWN:
