@@ -4,7 +4,7 @@
 Demo Video: 
 
 ## GitHub Repository
-GitHub Repo:
+GitHub Repo: https://github.com/dal384579/Final-Project
 
 ## Description
 For this project, I have two other files, outside of my src folder. These two files are my proposal, which includes my timeline for my work, goals, and a short description of why I chose this project! The other file is my requirements text file. This contains the names of the libraries I used for this project which is pygame, what I used to launch and initialize my game, and random, which was used to create random tiles. 
