@@ -152,9 +152,9 @@ def main():
     full_width, full_height = full_screen.get_size()
     clock = pygame.time.Clock()
 
-    board_surface = pygame.Surface((Size, Size))
-    board_hori = (full_width - Size) // 2
-    board_vert = (full_height - Size) // 2
+    board_surface = pygame.Surface((Screen, Screen))
+    board_hori = (full_width - Screen) // 2
+    board_vert = (full_height - Screen) // 2
 
     board = [[0] * Size for _ in range(Size)]
     new_tile(board)
