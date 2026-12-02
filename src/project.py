@@ -26,6 +26,7 @@ Screen_Width = Screen
 
 
 #color for tiles and bg
+Fullscreen_bg = (30, 30, 46)
 Bg_Color = (255, 253, 208) #cream
 Blank_Space_Tile = (255, 255, 255) #white
 Tile_Colors = {
