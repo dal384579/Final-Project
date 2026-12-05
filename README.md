@@ -1,7 +1,7 @@
 # 2048 Final Project
 
 ## Demo
-Demo Video: 
+Demo Video: https://youtu.be/bRuREDZoUgA
 
 ## GitHub Repository
 GitHub Repo: https://github.com/dal384579/Final-Project
